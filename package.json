@@ -1,0 +1,8 @@
+{
+  "name": "web-components-playground",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "vercel": "^50.33.0"
+  }
+}
